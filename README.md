@@ -2,8 +2,8 @@
 
 **M.S. Student @ CMKL University**
 
-I'm a Master's student in Artificial Intelligence and Computer Engineering at CMKL University, interested in building more efficient, reliable, and resource-conscious data and AI systems.
+I'm Phyo Min Khant (Danny), a master's student in Artificial Intelligence and Computer Engineering at CMKL University, graduating in 2027.
 
-My interests include agentic AI, trustworthy AI, AI-driven optimization, database systems, LLM inference optimization, and data platforms. I'm passionate about exploring how AI can improve system performance, reduce computational costs, and make intelligent systems more dependable through research and hands-on engineering.
+I am currently working under the supervision of Prof. Supawit Chockchowwat on AI-driven optimization of applications and databases. Beyond that, I'm interested in data systems, trustworthy AI, and neuro-formal verification.
 
-Currently, my research explores LLM-assisted application and database optimization for database-backed applications.
+I'm always open to collaborating on problems where AI, databases, and dependable computing systems meet.
